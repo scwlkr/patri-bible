@@ -1,0 +1,165 @@
+.verse {
+  position: relative;
+  margin: 0;
+  font-family: var(--reader-verse-font);
+  font-size: var(--reader-verse-size);
+  line-height: var(--reader-line-height);
+  overflow-wrap: anywhere;
+}
+
+.verse.paragraph-start {
+  margin-top: 0.8rem;
+}
+
+.scripture-heading {
+  margin: 1.35rem 0 0.45rem;
+  font-family: var(--brand-serif);
+  line-height: 1.25;
+}
+
+.scripture-heading.heading-level-1 {
+  font-size: 1.2em;
+}
+
+.scripture-heading.heading-level-2,
+.scripture-heading.heading-level-3 {
+  font-size: 1em;
+}
+
+.scripture-heading.heading-reference {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.verse-poetry {
+  padding-left: 1.25rem;
+}
+
+.verse-poetry.poetry-level-2 {
+  padding-left: 2.5rem;
+}
+
+.verse-poetry.poetry-level-3 {
+  padding-left: 3.75rem;
+}
+
+.verse-list {
+  padding-left: 1.25rem;
+}
+
+.verse-list.list-level-2,
+.verse-list.list-level-3 {
+  padding-left: 2.5rem;
+}
+
+.verse-footnotes {
+  margin: 0.4rem 0 0.9rem 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.85em;
+  line-height: 1.45;
+}
+
+.verse-footnotes sup,
+.footnote-reference {
+  margin-right: 0.35rem;
+  font-weight: 700;
+}
+
+.location-status {
+  margin: -0.75rem 0 1.5rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.scripture-article {
+  width: min(100%, calc(var(--reader-measure) + 7rem));
+  margin: 0 auto;
+  padding: 0 3.5rem;
+}
+
+.passage-title {
+  margin: 1.55rem 0 1.5rem;
+  text-align: center;
+}
+
+.passage-title h1 {
+  margin: 0;
+  font-size: clamp(3.2rem, 5vw, 4.9rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+
+.translation-kicker {
+  margin: 0.45rem 0 1rem;
+  color: var(--foreground);
+  font-family: var(--brand-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.passage-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  color: var(--accent);
+}
+
+.passage-divider::before,
+.passage-divider::after {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+  content: "";
+}
+
+.divider-mark {
+  width: 0.95rem;
+  height: 0.95rem;
+  background: currentColor;
+  mask: url("/brand/patri-bible-mark.svg") center / contain no-repeat;
+}
+
+.scripture-article .verse-block {
+  position: relative;
+  margin: 0 0 0.23rem;
+  padding-left: 3.2rem;
+}
+
+.verse sup {
+  position: absolute;
+  top: 0.1em;
+  left: -3.2rem;
+  width: 1.5rem;
+  margin: 0;
+  color: var(--text-secondary);
+  text-align: center;
+  font-family: var(--brand-serif);
+  font-size: 0.55em;
+  font-weight: 400;
+  line-height: 2;
+}
+
+@media (max-width: 520px) {
+  .passage-title {
+    margin-top: 1.7rem;
+    margin-right: max(-3.25rem, -52px);
+    margin-left: max(-3.25rem, -52px);
+  }
+
+  .scripture-article {
+    padding: 0 min(3.25rem, 52px);
+  }
+
+  .scripture-article .verse-block {
+    padding-left: min(2rem, 32px);
+  }
+
+  .scripture-article .verse sup {
+    left: max(-2rem, -32px);
+  }
+}

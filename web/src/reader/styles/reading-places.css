@@ -1,0 +1,10 @@
+.reader-place-bar { margin-block: 0.5rem; font: 400 0.85rem/1.4 var(--brand-sans); }
+.reader-place-icons { position: relative; display: flex; align-items: center; gap: 0.5rem; }
+.reader-place-icon { display: flex; align-items: center; justify-content: center; gap: 0.25rem; width: 56px; min-height: 44px; border: 1px solid var(--border); border-radius: var(--control-radius); color: var(--foreground); background: var(--verse-highlight); touch-action: pan-y; -webkit-touch-callout: none; }
+.reader-place-icon[data-occupied="false"] { background: var(--control-surface); border-color: var(--verse-highlight); }
+.reader-place-icon[aria-current="location"] { outline: 2px solid var(--foreground); outline-offset: 2px; font-weight: 700; }
+.reading-place-menu { position: absolute; inset-inline-start: 0; top: calc(100% + 0.5rem); z-index: 30; display: grid; width: min(28rem, calc(100vw - 2rem)); max-height: 65vh; overflow: auto; background: var(--background); border: 1px solid var(--border); border-radius: var(--control-radius); padding: 0.25rem; }
+.reading-place-menu button { min-height: 44px; padding: 0.5rem 0.75rem; text-align: start; white-space: normal; overflow-wrap: anywhere; }
+.reading-place-undo { display: flex; align-items: center; gap: 0.5rem; }
+.reading-place-undo button { min-width: 44px; min-height: 44px; }
+@media (forced-colors: active) { .reader-place-icon { background: Canvas; color: CanvasText; border-color: ButtonText; } .reader-place-icon[aria-current="location"] { outline-color: Highlight; } }

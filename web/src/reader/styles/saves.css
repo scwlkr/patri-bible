@@ -1,0 +1,16 @@
+.save-actions { margin: 1rem 0; padding: 0.9rem; border: 1px solid var(--border); border-radius: 0.5rem; background: var(--card); color: var(--foreground); }
+.save-actions h2 { font: 600 1rem var(--brand-sans); margin: 0; }
+.save-actions p { font: 400 0.85rem/1.5 var(--brand-sans); }
+.save-action-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0; }
+.save-folder-choices, .save-folder-delete { margin: 0.75rem 0; padding: 0.75rem; border: 1px solid var(--border); border-radius: 0.4rem; }
+.save-folder-choices label { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0.5rem 0; overflow-wrap: anywhere; }
+.save-folder-choices input { flex: 0 0 auto; margin-top: 0.2rem; }
+.save-folder-create, .save-folder-create label, .saved-folders > label { display: grid; gap: 0.5rem; }
+.save-folder-create { margin: 1rem 0; }
+.save-folder-create input, .saved-folders select { min-width: 0; max-width: 100%; width: 100%; }
+.saved-folders h3 { font: 600 0.95rem var(--brand-sans); overflow-wrap: anywhere; }
+.saved-passage-list { display: grid; gap: 0.75rem; list-style: none; padding: 0; }
+.saved-passage-list li { display: grid; gap: 0.4rem; }
+.saved-folders button { max-width: 100%; white-space: normal; text-align: left; }
+.save-actions [aria-disabled="true"], .saved-folders [aria-disabled="true"] { opacity: 0.6; cursor: wait; }
+.verse-save-marker { position: absolute; right: -1.25rem; top: 0.1rem; font: 600 0.75rem var(--brand-sans); color: var(--foreground); }

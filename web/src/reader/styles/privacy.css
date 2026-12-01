@@ -1,0 +1,137 @@
+.privacy-support {
+  position: relative;
+  margin-top: 0.65rem;
+}
+
+.privacy-support > summary {
+  display: grid;
+  align-items: center;
+  width: fit-content;
+  min-width: 44px;
+  min-height: 44px;
+  margin-left: auto;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--input);
+  border-radius: 0.65rem;
+  background: var(--control-surface);
+  color: var(--foreground);
+  cursor: pointer;
+  font: inherit;
+  list-style-position: inside;
+}
+
+.privacy-support-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.privacy-support-panel > h2,
+.privacy-support-panel h3,
+.privacy-support-panel p {
+  margin: 0;
+}
+
+.privacy-support-panel section,
+.privacy-summary {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.privacy-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.privacy-links a,
+.support-email-draft {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+.support-evidence-preview {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.support-evidence-preview > div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) minmax(0, 2fr) auto;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.support-evidence-preview dt {
+  font-weight: 700;
+}
+
+.support-evidence-preview dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.support-control-note {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.destructive-button {
+  border-color: var(--destructive) !important;
+}
+
+.erase-confirmation {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 2px solid var(--input);
+  border-radius: 0.75rem;
+}
+
+.erase-confirmation h3:focus {
+  outline: 3px solid currentColor;
+  outline-offset: 0.2rem;
+}
+
+.erase-confirmation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.erase-status {
+  color: var(--text-secondary);
+  font-weight: 700;
+}
+
+.centered > .privacy-support {
+  width: min(100%, 36rem);
+}
+
+.centered .privacy-support > summary {
+  margin-left: 0;
+}
+
+.centered .privacy-support-panel {
+  position: static;
+  width: 100%;
+  max-height: none;
+  margin-top: 0.75rem;
+}
+
+
+.reader .privacy-support > summary { margin-left: 0; }
+.privacy-support summary:focus-visible,
+.reader-panel a:focus-visible {
+  outline: var(--focus-width) solid currentColor;
+  outline-offset: 2px;
+}
+@media (max-width: 42rem) {
+  .support-evidence-preview > div { grid-template-columns: 1fr; }
+}

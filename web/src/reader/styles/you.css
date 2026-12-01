@@ -1,0 +1,23 @@
+.you-main { max-width: 52rem; margin: 0 auto; padding: 2rem clamp(1rem, 4vw, 3rem) 4rem; }
+.you-page { font-family: var(--brand-sans); overflow-wrap: anywhere; }
+.you-page-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+.you-page h1 { margin: 0; font: 500 clamp(2rem, 5vw, 2.75rem) var(--brand-serif); }
+.you-page h1:focus { outline: none; }
+.you-page h1:focus-visible { outline: var(--focus-width) solid var(--ring); outline-offset: var(--focus-offset); }
+.you-local-status { color: var(--muted-foreground); font-weight: 600; }
+.you-page p { line-height: 1.6; }
+.you-page h2 { font: 500 1.5rem var(--brand-serif); }
+.you-activity, .you-settings { margin-top: 2rem; }
+.you-activity-controls { margin: 0; padding: 0; border: 0; min-width: 0; }
+.you-activity-controls > section, .you-settings > fieldset, .you-settings > section { margin-block: 1.25rem; padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); color: var(--foreground); min-width: 0; }
+.you-page button, .you-page input, .you-page select { max-width: 100%; }
+.you-page button { white-space: normal; }
+.you-page .profile-highlight-groups ul { padding-inline-start: 1.25rem; }
+.you-page .profile-highlight-groups button { min-height: var(--control-target); }
+.you-page .presentation-controls legend { font: 600 1.1rem var(--brand-sans); }
+.you-page .local-profile-panel > h2:first-child { margin-top: 0; }
+.you-page .profile-counts { color: var(--muted-foreground); }
+.you-page .you-settings a { color: var(--foreground); }
+.you-page .you-settings a:focus-visible { outline: var(--focus-width) solid var(--ring); outline-offset: var(--focus-offset); }
+@media (max-width: 42rem) { .you-main { padding-top: 1.25rem; } .you-activity-controls > section, .you-settings > fieldset, .you-settings > section { padding: 0.9rem; } }
+@media (forced-colors: active) { .you-activity-controls > section, .you-settings > fieldset, .you-settings > section { background: Canvas; color: CanvasText; border-color: CanvasText; } }

@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface-page); color: var(--foreground); font-family: var(--brand-sans); font-synthesis: none; text-size-adjust: 100%; }
+a { color: inherit; }
+a:hover { color: var(--accent); }
+a:focus-visible, main:focus, #choices:focus { outline: var(--focus-width) solid var(--ring); outline-offset: var(--focus-offset); }
+[data-web-surface="blog"] a { text-decoration: none; }

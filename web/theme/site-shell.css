@@ -1,0 +1,162 @@
+.product {
+  font-family: var(--brand-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: fit-content;
+  color: var(--foreground);
+}
+
+.brand-lockup-compact {
+  gap: 0.55rem;
+}
+
+.brand-mark {
+  display: inline-block;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  background: currentColor;
+  mask: url("/brand/patri-bible-mark.svg") center / contain no-repeat;
+}
+
+.brand-lockup-compact .brand-mark {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.site-header {
+  --navigation-underline-offset: 16px;
+  position: relative;
+  z-index: 30;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 78px;
+  padding: 0 clamp(1.5rem, 5.2vw, 5rem);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-page);
+}
+
+.site-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.site-header .brand-lockup-compact {
+  gap: 0.9rem;
+}
+
+.site-header .brand-mark {
+  width: 1.65rem;
+  height: 1.65rem;
+}
+
+.site-header .product {
+  font-family: var(--brand-serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.site-navigation {
+  display: flex;
+  align-items: stretch;
+  height: 78px;
+  gap: clamp(1rem, 2.2vw, 2.5rem);
+}
+
+.site-navigation button,
+.site-navigation a {
+  position: relative;
+  padding: 0 0.25rem;
+  border: 0;
+  background: transparent;
+  color: var(--foreground);
+  font-family: var(--brand-serif);
+  font-size: 1.06rem;
+}
+.site-navigation a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.site-navigation button:hover,
+.site-navigation button:focus-visible,
+.site-navigation a:hover,
+.site-navigation a:focus-visible {
+  color: var(--brand-brass-dark);
+}
+
+.site-navigation [aria-current="page"]::after {
+  position: absolute;
+  right: 0;
+  bottom: var(--navigation-underline-offset);
+  left: 0;
+  height: 2px;
+  background: var(--foreground);
+  content: "";
+}
+
+
+.site-header--reader { grid-template-columns: minmax(12rem, 1fr) auto minmax(12rem, 1fr); }
+
+.site-header :is(a, button):focus-visible, .site-footer a:focus-visible { outline: var(--focus-width) solid var(--ring); outline-offset: var(--focus-offset); }
+.site-header .brand-lockup { text-decoration: none; }
+
+.skip-link { position: absolute; top: -100px; left: 1rem; padding: 1rem; background: var(--surface-page); color: var(--foreground); z-index: 40; }
+.skip-link:focus { top: 1rem; outline: var(--focus-width) solid var(--ring); }
+
+.site-footer { margin: 0 clamp(1.5rem, 5vw, 5rem); padding: 2rem 0; border-top: 1px solid var(--border); color: var(--muted-foreground); font-family: var(--brand-sans); }
+.site-footer-chrome { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; }
+.site-footer-chrome > p { margin: 0; font: 1rem var(--brand-serif); }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.site-footer nav a { display: inline-flex; align-items: center; min-height: var(--control-target); color: inherit; font-size: .85rem; text-decoration: none; }
+.site-footer nav a:hover { color: var(--brand-brass-dark); }
+
+@media (max-width: 760px) {
+  .site-header {
+    --navigation-underline-offset: 2px;
+    grid-template-columns: 1fr auto;
+    gap: 0.5rem;
+    min-height: 66px;
+    padding: 0 1rem;
+  }
+
+  .site-header .product {
+    font-size: 0.95rem;
+    letter-spacing: 0.12em;
+  }
+
+  .site-navigation {
+    flex-wrap: wrap;
+    min-height: 44px;
+    grid-row: 2;
+    grid-column: 1 / -1;
+    justify-content: center;
+    height: auto;
+    gap: clamp(0.7rem, 4vw, 2rem);
+  }
+
+  .site-navigation button,
+  .site-navigation a {
+    min-height: 44px;
+    font-size: 0.9rem;
+  }
+
+
+
+  .site-header:not(.site-header--reader) { grid-template-columns: 1fr; padding-top: 1rem; }
+  .site-header:not(.site-header--reader) .site-header-brand { justify-content: center; }
+  .site-footer-chrome { flex-direction: column; align-items: start; }
+}

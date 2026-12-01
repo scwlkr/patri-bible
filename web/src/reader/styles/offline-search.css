@@ -1,0 +1,4 @@
+.offline-search-preparation { border-top: 1px solid var(--border); margin-block-start: var(--space-4); padding-block-start: var(--space-4); }
+.offline-search-preparation p { color: var(--muted-foreground); }
+.offline-search-preparation progress { width: 100%; accent-color: var(--primary); }
+.offline-search-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }

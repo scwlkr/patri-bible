@@ -1,0 +1,16 @@
+/* Reader styles are grouped by their owning feature; shared controls load last. */
+@import "./reader/styles/base.css";
+@import "./reader/styles/shell.css";
+@import "./reader/styles/sidebar.css";
+@import "./reader/styles/toolbar.css";
+@import "./reader/styles/scripture.css";
+@import "./reader/styles/highlights.css";
+@import "./reader/styles/saves.css";
+@import "./reader/styles/reading-places.css";
+@import "./reader/styles/you.css";
+@import "./components/profile-library.css";
+@import "./reader/styles/loading.css";
+@import "./reader/styles/search.css";
+@import "./reader/styles/offline-search.css";
+@import "./reader/styles/privacy.css";
+@import "./reader/styles/aside.css";

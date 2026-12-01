@@ -1,0 +1,165 @@
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("/brand/fonts/SourceSerif4-Variable.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 200 900;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("/brand/fonts/SourceSans3-Variable.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 200 900;
+}
+
+/* Shared brand and control contract. Page profiles preserve existing appearances. */
+:root {
+  --brand-ink: #13110e;
+  --brand-parchment: #f4eddf;
+  --brand-light: #fffdf8;
+  --brand-stone-dark: #514b43;
+  --brand-stone-light: #cfc4b2;
+  --brand-brass: #b08a52;
+  --brand-brass-dark: #7d6037;
+  --brand-error: #8a2d26;
+  --brand-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --brand-sans: "Source Sans 3", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --control-target: 44px;
+  --control-padding-block: 0.6rem;
+  --control-padding-inline: var(--space-3);
+  --control-radius: 0.65rem;
+  --control-disabled-opacity: 0.55;
+  --focus-width: 3px;
+  --focus-offset: 3px;
+  --search-focus-offset: 2px;
+
+  --surface-page: #fffcf7;
+  --surface-side: #faf6ed;
+  --surface-card: var(--surface-page);
+  --surface-hover: #f3eadc;
+  --surface-border: #e5dbcb;
+  --text-muted: #5e5850;
+  --accent: #9b805a;
+  --control-background: var(--brand-parchment);
+  --control-border: #776c59;
+  --text: var(--brand-ink);
+  --text-secondary: var(--brand-stone-dark);
+  --focus-color: var(--brand-brass-dark);
+
+  /* shadcn semantic colors, mapped onto the same page/brand tokens. */
+  --background: var(--surface-page);
+  --foreground: var(--text);
+  --card: var(--surface-card);
+  --card-foreground: var(--text);
+  --popover: var(--surface-card);
+  --popover-foreground: var(--text);
+  --primary: var(--text);
+  --primary-foreground: var(--control-background);
+  --secondary: var(--surface-side);
+  --secondary-foreground: var(--text);
+  --muted: var(--surface-side);
+  --muted-foreground: var(--text-muted);
+  --accent-foreground: var(--text);
+  --destructive: var(--brand-error);
+  --border: var(--surface-border);
+  --input: var(--control-border);
+  --ring: var(--focus-color);
+  --radius: var(--control-radius);
+}
+
+:root:not([data-web-surface]) {
+  --control-surface: var(--brand-light);
+}
+
+:root[data-reader-appearance="light"] {
+  --control-background: var(--brand-light);
+  --control-border: #696963;
+  --control-surface: var(--brand-parchment);
+  --surface-page: var(--brand-light);
+  --surface-side: #faf8f3;
+  --surface-hover: #f4efe7;
+}
+:root[data-reader-appearance="dark"] {
+  --control-background: var(--brand-ink);
+  --control-border: #8c826f;
+  --control-surface: #25211c;
+  --text: var(--brand-parchment);
+  --text-secondary: var(--brand-stone-light);
+  --focus-color: var(--brand-brass);
+  --surface-page: #171511;
+  --surface-side: #211e19;
+  --surface-card: var(--control-surface);
+  --surface-border: #544b3d;
+  --text-muted: #d1c7b9;
+  --surface-hover: #332c22;
+  --accent: #c2a77d;
+  --brand-brass-dark: var(--accent);
+  color-scheme: dark;
+}
+
+/* Static palette and system appearance remain independent of Reader preferences. */
+:root[data-web-surface="blog"],
+:root[data-web-surface="information"] {
+  color-scheme: light dark;
+  --surface-page: var(--brand-parchment);
+  --text: #29241d;
+  --text-muted: #706452;
+  --accent: #795d32;
+  --surface-border: #d7cbb7;
+  --surface-card: #ede3d2;
+  --focus-color: var(--accent);
+
+}
+:root[data-web-surface="information"] {
+  --surface-page: var(--brand-parchment);
+  --surface-card: var(--brand-light);
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-web-surface] { --brand-brass-dark: var(--accent); }
+  :root[data-web-surface="blog"] {
+    --surface-page: #171510;
+    --text: #e9e0d0;
+    --text-muted: #b4a791;
+    --accent: #c8a86f;
+    --surface-border: #43392b;
+    --surface-card: #292218;
+  }
+  :root[data-web-surface="information"] {
+    --surface-page: var(--brand-ink);
+    --text: var(--brand-parchment);
+    --text-secondary: var(--brand-stone-light);
+    --text-muted: var(--brand-stone-light);
+    --surface-card: #25211c;
+    --surface-border: #544b3d;
+    --accent: #c2a77d;
+    --focus-color: var(--accent);
+    color-scheme: dark;
+  }
+}
+
+@media (prefers-contrast: more), (forced-colors: active) {
+  :root,
+  :root[data-reader-appearance],
+  :root[data-web-surface] {
+    --control-background: Canvas;
+    --control-border: CanvasText;
+    --control-surface: ButtonFace;
+    --text: CanvasText;
+    --text-secondary: CanvasText;
+    --focus-color: Highlight;
+    --surface-page: Canvas;
+    --surface-side: Canvas;
+    --surface-card: Canvas;
+    --surface-border: CanvasText;
+    --text-muted: CanvasText;
+    --surface-hover: Canvas;
+    --accent: CanvasText;
+  }
+  :root[data-web-surface="blog"] { --accent: LinkText; }
+}

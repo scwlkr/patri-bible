@@ -1,0 +1,78 @@
+.reader-skeleton {
+  display: block;
+  background: color-mix(in srgb, var(--surface-border) 76%, var(--surface-page));
+  border-radius: 4px;
+  animation: reader-skeleton-pulse 2.4s ease-in-out infinite;
+}
+@keyframes reader-skeleton-pulse {
+  0%, 100% { opacity: .95; }
+  50% { opacity: .5; }
+}
+.reader-loading-header .site-navigation { align-items: center; }
+.reader-loading-menu { display: none; }
+.reader-loading-brand-icon { height: 26px; flex-shrink: 0; }
+.reader-loading-brand-name { height: 12px; }
+.reader-loading-nav { height: 10px; }
+.reader-loading-header .header-search { border-radius: 999px; }
+.reader-loading-sidebar {
+  min-height: calc(100vh - 78px);
+  padding: 2rem 1.8rem;
+  background: var(--surface-side);
+  border-right: 1px solid var(--border);
+}
+.reader-loading-sidebar .reader-skeleton { height: 11px; margin-bottom: 1.6rem; }
+.reader-loading-sidebar .reader-loading-sidebar-kicker { height: 8px; margin-bottom: 2.2rem; }
+.reader-loading-sidebar-divider { margin: 2rem 0; height: 1px; background: var(--border); }
+.reader-loading-main { min-width: 0; }
+.reader-loading-toolbar {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  border-bottom: 1px solid var(--border);
+}
+.reader-loading-controls, .reader-loading-tools { display: flex; align-items: center; gap: .55rem; }
+.reader-loading-control { height: 39px; width: 94px; border: 1px solid var(--border); border-radius: .65rem; padding: 13px; }
+.reader-loading-control:nth-child(2) { width: 49px; }
+.reader-loading-control:nth-child(3) { width: 72px; }
+.reader-loading-control .reader-skeleton { height: 9px; }
+.reader-loading-tool { height: 35px; width: 35px; border-radius: 50%; }
+.reader-loading-article { width: min(100%, calc(var(--reader-measure) + 7rem)); margin: 0 auto; padding: 0 3.5rem 3rem; }
+.reader-loading-heading { display: flex; flex-direction: column; align-items: center; margin: 2.25rem 0 1.5rem; }
+.reader-loading-title { height: 47px; border-radius: 6px; }
+.reader-loading-edition { height: 8px; margin: 1.1rem 0 1.4rem; }
+.reader-loading-verses { position: relative; }
+.reader-loading-verses::after { content: ""; position: absolute; inset: 65% 0 0; pointer-events: none; background: linear-gradient(transparent, var(--surface-page)); }
+.reader-loading-verse { display: grid; grid-template-columns: 1rem minmax(0, 1fr); gap: 1rem; margin: 0 0 1.15rem; }
+.reader-loading-verse-number { height: 7px; margin-top: 2px; }
+.reader-loading-lines { display: grid; gap: 13px; }
+.reader-loading-lines .reader-skeleton { height: 11px; }
+.reader-loading-verse:nth-child(3) { margin-bottom: 1.7rem; }
+.reader-loading-aside { padding-top: 2rem; }
+.reader-loading-card { padding: 1.6rem; border: 1px solid var(--border); border-radius: .75rem; margin-bottom: 1.3rem; }
+.reader-loading-card .reader-skeleton { height: 10px; margin-bottom: 1.1rem; }
+.reader-loading-card .reader-skeleton:first-child { height: 14px; margin-bottom: 1.7rem; }
+@media (max-width: 1160px) { .reader-loading-aside { display: none; } }
+@media (max-width: 760px) {
+  .reader-loading-header { padding-top: .8rem; }
+  .reader-loading-menu { display: block; height: 38px; }
+  .reader-loading-brand-name { max-width: 115px; }
+  .reader-loading-sidebar { display: none; }
+  .reader-loading-toolbar { min-height: 65px; }
+  .reader-loading-control { width: 88px; height: 36px; padding: 12px; }
+  .reader-loading-control:nth-child(2) { width: 43px; }
+  .reader-loading-control:nth-child(3) { width: 57px; }
+  .reader-loading-tools { gap: .45rem; }
+  .reader-loading-tool { width: 29px; height: 29px; }
+  .reader-loading-article { padding: 0 3.25rem 2rem; }
+  .reader-loading-heading { margin: 1.9rem -3.25rem 1.25rem; }
+  .reader-loading-title { height: 44px; }
+  .reader-loading-lines { gap: 14px; }
+  .reader-loading-verse { margin-bottom: 1.45rem; }
+}
+@media (prefers-reduced-motion: reduce) { .reader-skeleton { animation: none; } }
+@media (forced-colors: active) {
+  .reader-skeleton { background: GrayText; animation: none; }
+  .reader-loading-verses::after { display: none; }
+}
