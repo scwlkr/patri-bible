@@ -28,12 +28,6 @@ export function ReaderFooter({ passage, readerStateCode, translationSwitch, eras
     <div><dt>Rights</dt><dd>{passage.translation.requiredNotice}</dd></div>
     {passage.translation.identity === "dra-1899" && <div><dt>Numbering</dt><dd>Douay–Rheims chapter and verse numbering; Psalms may differ from other editions.</dd></div>}
     </dl>
-    <a href="https://wlkr.si">
-      <picture>
-        <source srcSet="/brand/part-of-wlkr-si-dark.svg" media="(prefers-color-scheme: dark)" />
-        <img src="/brand/part-of-wlkr-si-light.svg" alt="Part of WLKR.SI" width="184" height="32" />
-      </picture>
-    </a>
     </SiteFooter>
   );
 }

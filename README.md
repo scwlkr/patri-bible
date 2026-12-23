@@ -1,7 +1,5 @@
 # Patri Bible
 
-[![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
-
 Patri Bible is a Scripture reader for web and iPhone. This source edition includes verified King James Version reading, local Exact search, highlights, saved passages, reading places and portable local profiles. It runs without an account. Hosted Search, PatriAI, Pocket Search and online profiles are outside this source edition.
 
 [Hosted reader](https://patribible.com) · [iPhone app](https://apps.apple.com/us/app/patri-bible/id6796825581) · [Support](https://patribible.com/support)

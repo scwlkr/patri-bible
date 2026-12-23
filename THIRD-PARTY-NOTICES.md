@@ -13,4 +13,4 @@ Adobe Source Sans 3 and Source Serif 4 are distributed under the SIL Open Font L
 
 ## Brand
 
-The Patri Bible artwork identifies Patri Bible. The linked Part of WLKR.SI badge uses the [WLKR.SI brand terms](https://wlkr.si/brand). The software license grants no trademark rights.
+The Patri Bible artwork identifies Patri Bible. The WLKR.SI name in the footer uses the [WLKR.SI brand terms](https://wlkr.si/brand). The software license grants no trademark rights.

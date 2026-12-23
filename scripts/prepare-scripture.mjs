@@ -55,7 +55,7 @@ const startup = JSON.parse(await readFile(destination(web + "kjv-1769/manifest.j
 await writeAtomically(ios + "kjv-1769-binding.json", JSON.stringify(startup.approvedBinding));
 
 for (const [source, name] of [
-  ...["patri-bible-mark.svg", "patri-bible-favicon-light.svg", "patri-bible-favicon-dark.svg", "patri-bible-favicon-mask.svg", "part-of-wlkr-si-light.svg", "part-of-wlkr-si-dark.svg"].map((name) =>
+  ...["patri-bible-mark.svg", "patri-bible-favicon-light.svg", "patri-bible-favicon-dark.svg", "patri-bible-favicon-mask.svg"].map((name) =>
     ["assets/" + name, "brand/" + name]),
   ...["SourceSerif4-Variable.ttf", "SourceSans3-Variable.ttf", "Source-Serif-4-OFL.txt", "Source-Sans-3-OFL.txt"].map((name) =>
     ["fonts/" + name, "brand/fonts/" + name]),

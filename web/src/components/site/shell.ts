@@ -2,6 +2,7 @@ import { createElement as h, type ReactNode } from "react";
 import { APP_STORE_URL } from "../../../app-store.ts";
 import { Button } from "../ui/button.ts";
 import { AppNavigation } from "./app-navigation.ts";
+import { studioName } from "./studio-name.ts";
 
 export function BrandLockup({ compact = false, linked = false }: { compact?: boolean; linked?: boolean }) {
   return h(linked ? "a" : "div", {
@@ -41,5 +42,11 @@ export function SiteFooter({ children, className = "" }: { children?: ReactNode;
         h("a", { href: "https://patribible.com/privacy" }, "Privacy"),
         h("a", { href: "https://patribible.com/support" }, "Support"),
         h("a", { className: "reader-app-link", href: APP_STORE_URL }, "Get the app ", h("span", { "aria-hidden": true }, "↗")))),
-    children);
+    children,
+    h("div", { className: "site-signature" },
+      h("a", { className: "site-signature-name", href: "https://wlkr.si", "aria-label": "WLKR.SI" },
+        h("svg", { viewBox: studioName.viewBox, width: 96, height: 24, fill: "currentColor", "aria-hidden": true }, h("path", { d: studioName.d }))),
+      h("p", null, `©${new Date().getFullYear()} WLKR.SI · `,
+        h("a", { href: "https://github.com/scwlkr/patri-bible" }, "GitHub"), " · ",
+        h("a", { href: "https://x.com/wlkrsi" }, "X"))));
 }
