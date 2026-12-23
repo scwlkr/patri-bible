@@ -68,7 +68,7 @@
   grid-template-columns: clamp(13.5rem, 18.7vw, 17rem) minmax(0, 1fr) clamp(17rem, 22.5vw, 20.5rem);
   align-items: start;
   gap: clamp(1.25rem, 3.1vw, 2.9rem);
-  min-height: calc(100vh - 78px);
+  grid-template-rows: minmax(100svh, auto);
   padding-right: clamp(1.25rem, 4.4vw, 4rem);
 }
 

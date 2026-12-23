@@ -120,6 +120,15 @@
 .site-footer { margin: 0 clamp(1.5rem, 5vw, 5rem); padding: 2rem 0; border-top: 1px solid var(--border); color: var(--muted-foreground); font-family: var(--brand-sans); }
 .site-footer-chrome { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; }
 .site-footer-chrome > p { margin: 0; font: 1rem var(--brand-serif); }
+main:has(+ .site-footer) { min-height: 100svh; }
+.site-signature { display: grid; justify-items: center; gap: 8px; padding-top: clamp(80px, 10vw, 128px); }
+.site-signature-name { position: relative; color: var(--foreground); }
+.site-signature-name svg { display: block; }
+.site-signature-name::after { position: absolute; inset: -12px -12px -4px; content: ""; }
+.site-signature p { margin: 0; font-size: 12px; line-height: 1.5; white-space: nowrap; }
+.site-signature p a { position: relative; color: inherit; text-decoration: none; }
+.site-signature p a::before { position: absolute; inset: -4px -5px -14px; content: ""; }
+@media (hover: hover) and (pointer: fine) { .site-signature p a:hover { color: var(--foreground); } }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 .site-footer nav a { display: inline-flex; align-items: center; min-height: var(--control-target); color: inherit; font-size: .85rem; text-decoration: none; }
 .site-footer nav a:hover { color: var(--brand-brass-dark); }
